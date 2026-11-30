@@ -1,0 +1,6 @@
+{
+  "name": "أطلس أوقيانوسيا الثلاثي الأبعاد",
+  "description": "كتاب جغرافي ثلاثي الأبعاد تفاعلي عن الخصائص الطبيعية لقارة أوقيانوسيا مع صور واقعية بتقنية الهولوغرام واختبار معرفي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
